@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ReelRadar — Insta Trends by City</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <header>
+      <div class="brand">
+        <h1>ReelRadar</h1>
+        <p>Search trending Instagram topics by Indian state and city.</p>
+      </div>
+    </header>
+
+    <section class="controls-card">
+      <div class="field-group">
+        <label for="stateSelect">Select state</label>
+        <select id="stateSelect" aria-label="Select state"></select>
+      </div>
+
+      <div class="field-group">
+        <label for="citySelect">Select city</label>
+        <select id="citySelect" aria-label="Select city"></select>
+      </div>
+
+      <button id="searchButton" class="primary-btn">Show trending tags</button>
+    </section>
+
+    <section id="resultSection" class="result-card hidden">
+      <div class="result-header">
+        <h2 id="resultTitle">Trending in</h2>
+        <p id="resultSubtitle">Sample trending hashtags for your city.</p>
+      </div>
+      <ul id="trendList" class="trend-list"></ul>
+      <div class="note-box">
+        <strong>Note:</strong> This demo uses sample data. A live Instagram feed requires a backend, Instagram API access, and developer permissions.
+      </div>
+    </section>
+
+    <section class="info-card">
+      <h2>How it works</h2>
+      <ul>
+        <li>Select a state. The app loads the largest cities for that state.</li>
+        <li>Pick a city. Click the button to see trending Instagram-style hashtags.</li>
+        <li>The prototype is static and ready for GitHub Pages deployment.</li>
+      </ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
